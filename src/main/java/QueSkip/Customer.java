@@ -11,7 +11,25 @@ public class Customer {
 
     //Constructors
     public Customer (String customerName, String customerSurname, String customerPhone, String customerEmail) {
-       this.customerId = nextcustomerId++;
+
+        //Validation
+       if(customerName.isBlank()) {
+           throw new IllegalArgumentException("Name cannot be empty");
+       }
+
+       if(customerSurname.isBlank()) {
+           throw new IllegalArgumentException("Surname cannot be empty");
+       }
+
+       if(customerPhone.isBlank()) {
+           throw new IllegalArgumentException("Phone number cannot be empty");
+       }
+
+       if(customerEmail.isBlank()) {
+           throw new IllegalArgumentException("Email cannot be empty");
+       }
+
+        this.customerId = nextcustomerId++;
         this.customerName = customerName;
         this.customerSurname= customerSurname;
         this.customerPhone = customerPhone;
