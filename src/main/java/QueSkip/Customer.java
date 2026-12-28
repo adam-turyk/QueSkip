@@ -3,7 +3,7 @@ package QueSkip;
 public class Customer {
 
     private int customerId;
-    private static int nextcustomerId = 1;
+    private static int nextCustomerId = 1;
     private String customerName;
     private String customerSurname;
     private String customerPhone;
@@ -29,7 +29,7 @@ public class Customer {
            throw new IllegalArgumentException("Email cannot be empty");
        }
 
-        this.customerId = nextcustomerId++;
+        this.customerId = nextCustomerId++;
         this.customerName = customerName;
         this.customerSurname= customerSurname;
         this.customerPhone = customerPhone;
